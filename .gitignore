@@ -1,0 +1,27 @@
+# Dependencies and generated output
+node_modules/
+coverage/
+*.log
+*.save
+*.tsbuildinfo
+
+# Local configuration and editor or OS files
+.env
+.env.*
+!.env.example
+!.env.sample
+.DS_Store
+Thumbs.db
+*~
+*.swp
+
+# Local SQLite scratch files and sidecars
+/scratch.sqlite
+/2025-11-02/2025-02-11__Angabe_javascript/w3schools.sqlite
+/test/persons.db
+*.db-journal
+*.db-shm
+*.db-wal
+*.sqlite-journal
+*.sqlite-shm
+*.sqlite-wal
